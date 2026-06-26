@@ -1,0 +1,70 @@
+[
+  {
+    "imagenId": "bandeja_001",
+    "imagenNombre": "Bandeja almuerzo con merma alta",
+    "fecha": "2026-06-26",
+    "hora": "13:25",
+    "turno": "Almuerzo",
+    "menuId": "menu_001",
+    "mermaTotal": 31.6,
+    "precision": 91.2,
+    "resultado": [
+      { "numero": 1, "compartimiento": "Entrada / Sopa", "porcentajeMerma": 20 },
+      { "numero": 2, "compartimiento": "Segundo", "porcentajeMerma": 45 },
+      { "numero": 3, "compartimiento": "Agua", "porcentajeMerma": 5 },
+      { "numero": 4, "compartimiento": "Fruta", "porcentajeMerma": 0 },
+      { "numero": 5, "compartimiento": "Postre", "porcentajeMerma": 18 }
+    ]
+  },
+  {
+    "imagenId": "bandeja_002",
+    "imagenNombre": "Bandeja almuerzo con merma media",
+    "fecha": "2026-06-26",
+    "hora": "13:32",
+    "turno": "Almuerzo",
+    "menuId": "menu_001",
+    "mermaTotal": 18.4,
+    "precision": 93.5,
+    "resultado": [
+      { "numero": 1, "compartimiento": "Entrada / Sopa", "porcentajeMerma": 12 },
+      { "numero": 2, "compartimiento": "Segundo", "porcentajeMerma": 25 },
+      { "numero": 3, "compartimiento": "Agua", "porcentajeMerma": 8 },
+      { "numero": 4, "compartimiento": "Fruta", "porcentajeMerma": 4 },
+      { "numero": 5, "compartimiento": "Postre", "porcentajeMerma": 22 }
+    ]
+  },
+  {
+    "imagenId": "bandeja_003",
+    "imagenNombre": "Bandeja almuerzo con merma baja",
+    "fecha": "2026-06-26",
+    "hora": "13:41",
+    "turno": "Almuerzo",
+    "menuId": "menu_001",
+    "mermaTotal": 9.8,
+    "precision": 94.1,
+    "resultado": [
+      { "numero": 1, "compartimiento": "Entrada / Sopa", "porcentajeMerma": 8 },
+      { "numero": 2, "compartimiento": "Segundo", "porcentajeMerma": 12 },
+      { "numero": 3, "compartimiento": "Agua", "porcentajeMerma": 6 },
+      { "numero": 4, "compartimiento": "Fruta", "porcentajeMerma": 0 },
+      { "numero": 5, "compartimiento": "Postre", "porcentajeMerma": 10 }
+    ]
+  },
+  {
+    "imagenId": "bandeja_004",
+    "imagenNombre": "Bandeja desayuno con merma alta",
+    "fecha": "2026-06-27",
+    "hora": "08:15",
+    "turno": "Desayuno",
+    "menuId": "menu_002",
+    "mermaTotal": 34.5,
+    "precision": 90.8,
+    "resultado": [
+      { "numero": 1, "compartimiento": "Entrada / Sopa", "porcentajeMerma": 40 },
+      { "numero": 2, "compartimiento": "Segundo", "porcentajeMerma": 35 },
+      { "numero": 3, "compartimiento": "Agua", "porcentajeMerma": 8 },
+      { "numero": 4, "compartimiento": "Fruta", "porcentajeMerma": 12 },
+      { "numero": 5, "compartimiento": "Postre", "porcentajeMerma": 30 }
+    ]
+  }
+]

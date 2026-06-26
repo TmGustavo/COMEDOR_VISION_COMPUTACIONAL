@@ -1,0 +1,16 @@
+[
+  {
+    "id": "rec_001",
+    "fecha": "2026-06-26",
+    "turno": "Almuerzo",
+    "prioridad": "Alta",
+    "estado": "Pendiente",
+    "compartimiento": "Segundo",
+    "alimento": "Arroz con pollo",
+    "problema": "El segundo presenta merma alta.",
+    "evidencia": "Merma promedio alta en bandejas simuladas.",
+    "interpretacion": "Puede existir sobreporción o baja aceptación del alimento.",
+    "recomendacion": "Revisar tamaño de porción o aceptación del menú.",
+    "accionTomada": ""
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "menu_001",
+    "fecha": "2026-06-26",
+    "turno": "Almuerzo",
+    "nombreMenu": "Menú universitario",
+    "compartimientos": [
+      { "numero": 1, "nombre": "Entrada / Sopa", "alimento": "Sopa de verduras" },
+      { "numero": 2, "nombre": "Segundo", "alimento": "Arroz con pollo" },
+      { "numero": 3, "nombre": "Agua", "alimento": "Refresco de cebada" },
+      { "numero": 4, "nombre": "Fruta", "alimento": "Plátano" },
+      { "numero": 5, "nombre": "Postre", "alimento": "Mazamorra morada" }
+    ]
+  },
+  {
+    "id": "menu_002",
+    "fecha": "2026-06-27",
+    "turno": "Desayuno",
+    "nombreMenu": "Desayuno universitario",
+    "compartimientos": [
+      { "numero": 1, "nombre": "Entrada / Sopa", "alimento": "Avena" },
+      { "numero": 2, "nombre": "Segundo", "alimento": "Pan con huevo" },
+      { "numero": 3, "nombre": "Agua", "alimento": "Infusión" },
+      { "numero": 4, "nombre": "Fruta", "alimento": "Manzana" },
+      { "numero": 5, "nombre": "Postre", "alimento": "Galleta" }
+    ]
+  }
+]
